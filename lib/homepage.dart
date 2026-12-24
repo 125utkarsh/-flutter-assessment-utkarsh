@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'cubit/user_cubit.dart';
 import 'models/user_model.dart';
-import 'repositories/user_repository.dart';
-import 'services/user_service.dart';
 import 'views/user_detail_page.dart';
 
 class HomePage extends StatefulWidget {
